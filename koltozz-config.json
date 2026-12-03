@@ -193,10 +193,16 @@
     ]
   },
   "features": {
-    "linkImport": true
+    "linkImport": true,
+    "rentVsBuy": false,
+    "commute": false,
+    "contract": false,
+    "share": false,
+    "icons": false
   },
   "inflation": {
     "rate": 4.4,
     "year": 2025
-  }
+  },
+  "pricesUpdated": "2026-12"
 }
