@@ -194,5 +194,9 @@
   },
   "features": {
     "linkImport": true
+  },
+  "inflation": {
+    "rate": 4.4,
+    "year": 2025
   }
 }
